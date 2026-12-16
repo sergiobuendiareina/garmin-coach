@@ -1,0 +1,49 @@
+[
+  {
+    "date": "2026-12-18",
+    "name": "Tempo 3x8",
+    "description": "Calidad del viernes. Si Body Battery < 40 o VFC baja: hazlo todo suave.",
+    "steps": [
+      {"type": "warmup", "min": 10, "pace": ["6:50", "6:15"]},
+      {"type": "repeat", "times": 3, "steps": [
+        {"type": "interval", "min": 8, "pace": ["5:20", "5:15"]},
+        {"type": "recovery", "min": 2}
+      ]},
+      {"type": "cooldown", "min": 10, "pace": ["6:50", "6:15"]}
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Larga 60 min",
+    "description": "Suave y conversacional. Si vas bien, últimos 10 min a 5:45.",
+    "steps": [
+      {"type": "interval", "min": 50, "pace": ["6:50", "6:15"]},
+      {"type": "interval", "min": 10, "pace": ["5:55", "5:40"], "note": "Opcional: solo si vas bien"}
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Series 5x3",
+    "description": "Series del lunes, provisional: se ajusta con los datos del fin de semana.",
+    "steps": [
+      {"type": "warmup", "min": 15, "pace": ["6:50", "6:15"]},
+      {"type": "repeat", "times": 5, "steps": [
+        {"type": "interval", "min": 3, "pace": ["4:55", "4:48"]},
+        {"type": "recovery", "min": 2}
+      ]},
+      {"type": "cooldown", "min": 10, "pace": ["6:50", "6:15"]}
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "name": "Suave 45 + rectas",
+    "description": "Rodaje suave y 4 rectas de 20 s, andando 1 min entre ellas.",
+    "steps": [
+      {"type": "interval", "min": 45, "pace": ["6:50", "6:15"]},
+      {"type": "repeat", "times": 4, "steps": [
+        {"type": "interval", "sec": 20, "note": "Rápido pero suelto"},
+        {"type": "recovery", "min": 1}
+      ]}
+    ]
+  }
+]
