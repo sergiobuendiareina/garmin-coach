@@ -724,10 +724,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "subscribed": null
         },
         {
@@ -798,10 +798,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "subscribed": null
         }
       ]
@@ -829,6 +829,51 @@
       "endDate": "2027-01-24",
       "numOfDaysInMonth": 31,
       "calendarItems": []
+    },
+    {
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-31",
+      "numOfDaysInMonth": 31,
+      "calendarItems": []
+    },
+    {
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-07",
+      "numOfDaysInMonth": 28,
+      "calendarItems": []
+    },
+    {
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-14",
+      "numOfDaysInMonth": 28,
+      "calendarItems": []
+    },
+    {
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-21",
+      "numOfDaysInMonth": 28,
+      "calendarItems": []
     }
-  ]
+  ],
+  "upcoming_events": [],
+  "primary_event": null,
+  "plans_scheduled": {
+    "trainingPlanList": [],
+    "searchFilter": {
+      "ownerId": 153781601,
+      "ownerDisplayName": null,
+      "trainingLevels": null,
+      "trainingStatusList": [
+        "Scheduled"
+      ],
+      "trainingTypes": null,
+      "trainingSubTypes": null,
+      "trainingVersions": null,
+      "allowedPrivacyList": null,
+      "locale": null,
+      "start": 1,
+      "limit": 50,
+      "planKey": false
+    }
+  }
 }
