@@ -10,8 +10,11 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "all, data o workouts"
+        description: "all, data, workouts o plans"
         default: all
+      delete_plan_ids:
+        description: "IDs de planes de Garmin a borrar (separados por comas)"
+        default: ""
 
 permissions:
   contents: write
@@ -44,6 +47,7 @@ jobs:
         env:
           GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
           GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
+          DELETE_PLAN_IDS: ${{ inputs.delete_plan_ids }}
         run: python scripts/sync.py "${{ inputs.mode || 'all' }}"
 
       - name: Guardar sesión de Garmin

@@ -275,6 +275,25 @@ def sync_workouts(api: Garmin, today: date) -> None:
     write_json(UPLOADED, dict(sorted(state.items())))
 
 
+def sync_plans(api: Garmin, today: date) -> None:
+    """Guarda los planes de Garmin activos y borra los de DELETE_PLAN_IDS."""
+    for pid in filter(None, os.getenv("DELETE_PLAN_IDS", "").replace(",", " ").split()):
+        print(f"Borrando plan de Garmin {pid}")
+        api.delete_training_plan(pid)
+    active = safe(api.get_active_training_plans, today.isoformat()) or {}
+    plans = [{
+        "id": p.get("trainingPlanId"),
+        "name": p.get("name"),
+        "type": dig(p, "trainingType", "typeKey"),
+        "category": p.get("trainingPlanCategory"),
+        "start": p.get("startDate"),
+        "end": p.get("endDate"),
+        "status": p.get("trainingStatus", {}).get("statusKey") if isinstance(p.get("trainingStatus"), dict) else p.get("trainingStatus"),
+    } for p in active.get("trainingPlanList") or []]
+    write_json(DATA / "training_plans.json", plans)
+    print(json.dumps(plans, ensure_ascii=False))
+
+
 def main() -> None:
     today = datetime.now(TZ).date()
     api = login()
@@ -283,6 +302,8 @@ def main() -> None:
         sync_data(api, today)
     if mode in ("all", "workouts"):
         sync_workouts(api, today)
+    if mode in ("all", "plans"):
+        sync_plans(api, today)
 
 
 if __name__ == "__main__":
