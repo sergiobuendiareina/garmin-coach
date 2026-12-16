@@ -176,6 +176,7 @@ STEP_TYPES = {
 }
 NO_TARGET = {"workoutTargetTypeId": 1, "workoutTargetTypeKey": "no.target", "displayOrder": 1}
 PACE_TARGET = {"workoutTargetTypeId": 6, "workoutTargetTypeKey": "pace.zone", "displayOrder": 6}
+HR_TARGET = {"workoutTargetTypeId": 4, "workoutTargetTypeKey": "heart.rate.zone", "displayOrder": 4}
 
 
 def build_steps(steps: list[dict], counter: list[int]) -> tuple[list[dict], int]:
@@ -217,6 +218,9 @@ def build_steps(steps: list[dict], counter: list[int]) -> tuple[list[dict], int]
             step["targetType"] = PACE_TARGET
             step["targetValueOne"] = mps(slow)
             step["targetValueTwo"] = mps(fast)
+        elif "hr" in s:  # [135, 150] pulsaciones
+            step["targetType"] = HR_TARGET
+            step["targetValueOne"], step["targetValueTwo"] = s["hr"]
         out.append({k: v for k, v in step.items() if v is not None})
     return out, total
 
