@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "id": 25416836882,
+    "start": "2026-12-16 18:25:28",
+    "type": "running",
+    "name": "Jerez de la Frontera - 12-16 Suave 40 + rectas",
+    "duration_min": 50.2,
+    "distance_km": 7.01,
+    "avg_pace_min_km": "7:09",
+    "avg_hr": 148.0,
+    "max_hr": 185.0,
+    "calories": 516.0,
+    "aerobic_te": 2.5999999046325684,
+    "anaerobic_te": 1.7000000476837158,
+    "training_load": null,
+    "vo2max": 51.0,
+    "elevation_gain_m": 47.0,
+    "avg_cadence": 154.046875
+  },
+  "laps": [
+    {
+      "n": 1,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 6.89,
+      "pace": "6:53",
+      "avg_hr": 142.0,
+      "max_hr": 156.0,
+      "cadence": 151.5625,
+      "elev_gain": 9.0
+    },
+    {
+      "n": 2,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 7.01,
+      "pace": "7:00",
+      "avg_hr": 140.0,
+      "max_hr": 149.0,
+      "cadence": 154.171875,
+      "elev_gain": 0.0
+    },
+    {
+      "n": 3,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 7.15,
+      "pace": "7:09",
+      "avg_hr": 144.0,
+      "max_hr": 150.0,
+      "cadence": 152.84375,
+      "elev_gain": 0.0
+    },
+    {
+      "n": 4,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 7.7,
+      "pace": "7:42",
+      "avg_hr": 146.0,
+      "max_hr": 153.0,
+      "cadence": 152.078125,
+      "elev_gain": 2.0
+    },
+    {
+      "n": 5,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 8.23,
+      "pace": "8:13",
+      "avg_hr": 146.0,
+      "max_hr": 150.0,
+      "cadence": 154.53125,
+      "elev_gain": 14.0
+    },
+    {
+      "n": 6,
+      "intensity": "ACTIVE",
+      "km": 0.38,
+      "min": 3.01,
+      "pace": "7:56",
+      "avg_hr": 148.0,
+      "max_hr": 151.0,
+      "cadence": 155.25,
+      "elev_gain": 6.0
+    },
+    {
+      "n": 7,
+      "intensity": "ACTIVE",
+      "km": 0.09,
+      "min": 0.33,
+      "pace": "3:46",
+      "avg_hr": 152.0,
+      "max_hr": 157.0,
+      "cadence": 166.375,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 8,
+      "intensity": "RECOVERY",
+      "km": 0.13,
+      "min": 1.0,
+      "pace": "7:39",
+      "avg_hr": 162.0,
+      "max_hr": 163.0,
+      "cadence": 156.796875,
+      "elev_gain": 2.0
+    },
+    {
+      "n": 9,
+      "intensity": "ACTIVE",
+      "km": 0.09,
+      "min": 0.33,
+      "pace": "3:46",
+      "avg_hr": 162.0,
+      "max_hr": 163.0,
+      "cadence": 164.75,
+      "elev_gain": 2.0
+    },
+    {
+      "n": 10,
+      "intensity": "RECOVERY",
+      "km": 0.14,
+      "min": 1.0,
+      "pace": "7:14",
+      "avg_hr": 169.0,
+      "max_hr": 173.0,
+      "cadence": 156.921875,
+      "elev_gain": 2.0
+    },
+    {
+      "n": 11,
+      "intensity": "ACTIVE",
+      "km": 0.08,
+      "min": 0.33,
+      "pace": "4:02",
+      "avg_hr": 174.0,
+      "max_hr": 176.0,
+      "cadence": 161.84375,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 12,
+      "intensity": "RECOVERY",
+      "km": 0.13,
+      "min": 1.0,
+      "pace": "7:26",
+      "avg_hr": 178.0,
+      "max_hr": 180.0,
+      "cadence": 156.78125,
+      "elev_gain": 2.0
+    },
+    {
+      "n": 13,
+      "intensity": "ACTIVE",
+      "km": 0.09,
+      "min": 0.33,
+      "pace": "3:40",
+      "avg_hr": 172.0,
+      "max_hr": 175.0,
+      "cadence": 166.5,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 14,
+      "intensity": "RECOVERY",
+      "km": 0.12,
+      "min": 1.0,
+      "pace": "8:12",
+      "avg_hr": 181.0,
+      "max_hr": 185.0,
+      "cadence": 158.390625,
+      "elev_gain": 3.0
+    },
+    {
+      "n": 15,
+      "intensity": "RECOVERY",
+      "km": 0.75,
+      "min": 4.86,
+      "pace": "6:26",
+      "avg_hr": 162.0,
+      "max_hr": 172.0,
+      "cadence": 155.15625,
+      "elev_gain": 0.0
+    }
+  ],
+  "hr_zones_min": {
+    "1": 0.2,
+    "2": 21.0,
+    "3": 23.8,
+    "4": 4.8,
+    "5": 0.0
+  },
+  "hr_zone_floors": {
+    "1": 104,
+    "2": 124,
+    "3": 145,
+    "4": 166,
+    "5": 186
+  }
+}

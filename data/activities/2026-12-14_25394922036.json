@@ -1,0 +1,47 @@
+{
+  "summary": {
+    "id": 25394922036,
+    "start": "2026-12-14 18:01:07",
+    "type": "hiit",
+    "name": "HIIT",
+    "duration_min": 63.0,
+    "distance_km": null,
+    "avg_pace_min_km": null,
+    "avg_hr": 126.0,
+    "max_hr": 178.0,
+    "calories": 497.0,
+    "aerobic_te": 2.5999999046325684,
+    "anaerobic_te": 1.7999999523162842,
+    "training_load": null,
+    "vo2max": null,
+    "elevation_gain_m": null,
+    "avg_cadence": null
+  },
+  "laps": [
+    {
+      "n": 1,
+      "intensity": null,
+      "km": 0.0,
+      "min": 63.04,
+      "pace": null,
+      "avg_hr": 126.0,
+      "max_hr": 178.0,
+      "cadence": null,
+      "elev_gain": null
+    }
+  ],
+  "hr_zones_min": {
+    "1": 13.3,
+    "2": 16.5,
+    "3": 14.8,
+    "4": 4.5,
+    "5": 0.0
+  },
+  "hr_zone_floors": {
+    "1": 104,
+    "2": 124,
+    "3": 145,
+    "4": 166,
+    "5": 186
+  }
+}

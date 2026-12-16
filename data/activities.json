@@ -214,5 +214,23 @@
     "vo2max": null,
     "elevation_gain_m": null,
     "avg_cadence": null
+  },
+  {
+    "id": 25416836882,
+    "start": "2026-12-16 18:25:28",
+    "type": "running",
+    "name": "Jerez de la Frontera - 12-16 Suave 40 + rectas",
+    "duration_min": 50.2,
+    "distance_km": 7.01,
+    "avg_pace_min_km": "7:09",
+    "avg_hr": 148.0,
+    "max_hr": 185.0,
+    "calories": 516.0,
+    "aerobic_te": 2.5999999046325684,
+    "anaerobic_te": 1.7000000476837158,
+    "training_load": null,
+    "vo2max": 51.0,
+    "elevation_gain_m": 47.0,
+    "avg_cadence": 154.046875
   }
 ]
