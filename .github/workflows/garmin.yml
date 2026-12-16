@@ -15,6 +15,9 @@ on:
       delete_plan_ids:
         description: "IDs de planes de Garmin a borrar (separados por comas)"
         default: ""
+      delete_event_ids:
+        description: "IDs de eventos de carrera de Garmin a borrar (separados por comas)"
+        default: ""
 
 permissions:
   contents: write
@@ -48,6 +51,7 @@ jobs:
           GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
           GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
           DELETE_PLAN_IDS: ${{ inputs.delete_plan_ids }}
+          DELETE_EVENT_IDS: ${{ inputs.delete_event_ids }}
         run: python scripts/sync.py "${{ inputs.mode || 'all' }}"
 
       - name: Guardar sesión de Garmin
