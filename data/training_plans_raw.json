@@ -1,0 +1,38 @@
+{
+  "active": {
+    "trainingPlanList": [],
+    "searchFilter": {
+      "ownerId": 153781601,
+      "ownerDisplayName": null,
+      "trainingLevels": null,
+      "trainingStatusList": [
+        "Scheduled, Completed"
+      ],
+      "trainingTypes": null,
+      "trainingSubTypes": null,
+      "trainingVersions": null,
+      "allowedPrivacyList": null,
+      "locale": null,
+      "start": 0,
+      "limit": 0,
+      "planKey": false
+    }
+  },
+  "all": {
+    "trainingPlanList": [],
+    "searchFilter": {
+      "ownerId": 153781601,
+      "ownerDisplayName": null,
+      "trainingLevels": null,
+      "trainingStatusList": [],
+      "trainingTypes": null,
+      "trainingSubTypes": null,
+      "trainingVersions": null,
+      "allowedPrivacyList": null,
+      "locale": null,
+      "start": 1,
+      "limit": 50,
+      "planKey": false
+    }
+  }
+}
