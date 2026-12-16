@@ -142,6 +142,31 @@ def activities(api: Garmin, start: str, end: str) -> list[dict]:
     return sorted(out, key=lambda r: r["start"] or "")
 
 
+def activity_detail(api: Garmin, act: dict) -> dict:
+    splits = safe(api.get_activity_splits, str(act["id"])) or {}
+    zones = safe(api.get_activity_hr_in_timezones, str(act["id"])) or []
+    laps = []
+    for lap in splits.get("lapDTOs") or []:
+        laps.append({
+            "n": lap.get("lapIndex"),
+            "intensity": lap.get("intensityType"),
+            "km": round((lap.get("distance") or 0) / 1000, 2),
+            "min": round((lap.get("duration") or 0) / 60, 2),
+            "pace": pace(lap.get("averageSpeed")),
+            "avg_hr": lap.get("averageHR"),
+            "max_hr": lap.get("maxHR"),
+            "cadence": lap.get("averageRunCadence"),
+            "elev_gain": lap.get("elevationGain"),
+        })
+    return {
+        "summary": act,
+        "laps": laps,
+        "hr_zones_min": {z.get("zoneNumber"): round((z.get("secsInZone") or 0) / 60, 1)
+                         for z in zones if isinstance(z, dict)},
+        "hr_zone_floors": {z.get("zoneNumber"): z.get("zoneLowBoundary") for z in zones if isinstance(z, dict)},
+    }
+
+
 def write_json(path: Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -155,7 +180,14 @@ def sync_data(api: Garmin, today: date) -> None:
         latest = daily(api, day)
         write_json(DATA / "daily" / f"{day}.json", latest)
     start = (today - timedelta(days=ACTIVITY_DAYS)).isoformat()
-    write_json(DATA / "activities.json", activities(api, start, today.isoformat()))
+    acts = activities(api, start, today.isoformat())
+    write_json(DATA / "activities.json", acts)
+    recent = (today - timedelta(days=3)).isoformat()
+    for a in acts:
+        target = DATA / "activities" / f"{(a['start'] or '')[:10]}_{a['id']}.json"
+        if a["id"] and (a["start"] or "") >= recent and not target.exists():
+            print(f"Detalle de actividad {a['id']}")
+            write_json(target, activity_detail(api, a))
     metrics = safe(api.get_max_metrics, today.isoformat())
     write_json(DATA / "latest.json", {
         "updated": datetime.now(TZ).isoformat(timespec="minutes"),
