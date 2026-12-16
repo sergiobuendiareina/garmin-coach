@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-16T09:22+01:00",
+  "today": {
+    "date": "2026-12-16",
+    "sleep": {
+      "hours": 5.05,
+      "score": 64,
+      "quality": "FAIR",
+      "deep_min": 119,
+      "rem_min": 43,
+      "awake_min": 1,
+      "avg_overnight_hrv": 66.0,
+      "body_battery_change": 52
+    },
+    "hrv": {
+      "status": "NONE",
+      "last_night_avg": 66,
+      "weekly_avg": null,
+      "baseline_low": 54,
+      "baseline_high": 72
+    },
+    "body_battery": {
+      "at_wake": 78,
+      "high": 78,
+      "low": 25,
+      "latest": 64
+    },
+    "stress": {
+      "avg": 17,
+      "max": 66,
+      "qualifier": "UNKNOWN"
+    },
+    "resting_hr": 52,
+    "resting_hr_7d": 53,
+    "steps": 2598,
+    "active_kcal": 64.0,
+    "training_readiness": {
+      "score": null,
+      "level": null,
+      "feedback": null,
+      "recovery_time_h": null
+    }
+  },
+  "vo2max_running": null
+}
