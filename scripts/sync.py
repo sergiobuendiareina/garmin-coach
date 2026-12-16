@@ -282,7 +282,14 @@ def sync_plans(api: Garmin, today: date) -> None:
         api.delete_training_plan(pid)
     active = safe(api.get_active_training_plans, today.isoformat()) or {}
     mine = safe(api.get_training_plans, 50) or {}
-    write_json(DATA / "training_plans_raw.json", {"active": active, "all": mine})
+    end = (today + timedelta(days=90)).isoformat()
+    weeks = [safe(api.get_calendar_week, (today + timedelta(days=7 * i)).isoformat()) for i in range(6)]
+    write_json(DATA / "training_plans_raw.json", {
+        "active": active, "all": mine,
+        "workouts": safe(lambda: api.get_workouts(0, 100, include_atp=True)),
+        "events": safe(api.get_calendar_events, today.isoformat(), end),
+        "calendar_weeks": weeks,
+    })
     plans = [{
         "id": p.get("trainingPlanId"),
         "name": p.get("name"),
