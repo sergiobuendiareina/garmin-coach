@@ -281,6 +281,8 @@ def sync_plans(api: Garmin, today: date) -> None:
         print(f"Borrando plan de Garmin {pid}")
         api.delete_training_plan(pid)
     active = safe(api.get_active_training_plans, today.isoformat()) or {}
+    mine = safe(api.get_training_plans, 50) or {}
+    write_json(DATA / "training_plans_raw.json", {"active": active, "all": mine})
     plans = [{
         "id": p.get("trainingPlanId"),
         "name": p.get("name"),
