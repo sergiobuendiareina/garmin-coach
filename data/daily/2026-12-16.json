@@ -20,8 +20,8 @@
   "body_battery": {
     "at_wake": 78,
     "high": 78,
-    "low": 25,
-    "latest": 36
+    "low": 24,
+    "latest": 24
   },
   "stress": {
     "avg": 22,
@@ -30,8 +30,8 @@
   },
   "resting_hr": 52,
   "resting_hr_7d": 53,
-  "steps": 14800,
-  "active_kcal": 627.0,
+  "steps": 14818,
+  "active_kcal": 629.0,
   "training_readiness": {
     "score": null,
     "level": null,
