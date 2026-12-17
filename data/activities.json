@@ -232,5 +232,23 @@
     "vo2max": 51.0,
     "elevation_gain_m": 47.0,
     "avg_cadence": 154.046875
+  },
+  {
+    "id": 25426666327,
+    "start": "2026-12-17 18:05:42",
+    "type": "hiit",
+    "name": "HIIT",
+    "duration_min": 56.2,
+    "distance_km": null,
+    "avg_pace_min_km": null,
+    "avg_hr": 131.0,
+    "max_hr": 187.0,
+    "calories": 460.0,
+    "aerobic_te": 2.299999952316284,
+    "anaerobic_te": 1.600000023841858,
+    "training_load": null,
+    "vo2max": null,
+    "elevation_gain_m": null,
+    "avg_cadence": null
   }
 ]
