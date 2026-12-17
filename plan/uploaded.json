@@ -23,5 +23,95 @@
     "date": "2026-12-23",
     "workout_id": 1795230456,
     "hash": "d3bdb67b9dea"
+  },
+  "2026-12-25|Suave 40": {
+    "date": "2026-12-25",
+    "workout_id": 1796180637,
+    "hash": "c7ca3116276a"
+  },
+  "2026-12-26|Larga 65": {
+    "date": "2026-12-26",
+    "workout_id": 1796180640,
+    "hash": "84d2ab08007a"
+  },
+  "2026-12-28|Series 6x1km": {
+    "date": "2026-12-28",
+    "workout_id": 1796180641,
+    "hash": "18fb55c13ae1"
+  },
+  "2026-12-30|Suave 45 + rectas": {
+    "date": "2026-12-30",
+    "workout_id": 1796180642,
+    "hash": "2678bd3281d6"
+  },
+  "2027-01-01|Suave 40": {
+    "date": "2027-01-01",
+    "workout_id": 1796180645,
+    "hash": "d34935486aeb"
+  },
+  "2027-01-02|Larga 70": {
+    "date": "2027-01-02",
+    "workout_id": 1796180646,
+    "hash": "1e23d0f86813"
+  },
+  "2027-01-04|Series 5x1200": {
+    "date": "2027-01-04",
+    "workout_id": 1796180648,
+    "hash": "d4c71b2cd583"
+  },
+  "2027-01-06|Suave 45 + rectas": {
+    "date": "2027-01-06",
+    "workout_id": 1796180649,
+    "hash": "1e54b5c73a15"
+  },
+  "2027-01-08|Tempo 3x10": {
+    "date": "2027-01-08",
+    "workout_id": 1796180652,
+    "hash": "2b216cd48ec7"
+  },
+  "2027-01-09|Larga 75": {
+    "date": "2027-01-09",
+    "workout_id": 1796180655,
+    "hash": "78c38a9dfb4b"
+  },
+  "2027-01-11|Ritmo carrera 4x2km": {
+    "date": "2027-01-11",
+    "workout_id": 1796180657,
+    "hash": "522b0ec17c70"
+  },
+  "2027-01-13|Suave 50 + rectas": {
+    "date": "2027-01-13",
+    "workout_id": 1796180659,
+    "hash": "de04af002b2b"
+  },
+  "2027-01-15|Tempo 25 continuo": {
+    "date": "2027-01-15",
+    "workout_id": 1796180660,
+    "hash": "14e3e2c94025"
+  },
+  "2027-01-16|Larga 80": {
+    "date": "2027-01-16",
+    "workout_id": 1796180665,
+    "hash": "51ab2ec61750"
+  },
+  "2027-01-18|Ritmo carrera 3x2km": {
+    "date": "2027-01-18",
+    "workout_id": 1796180671,
+    "hash": "5c5450f127ac"
+  },
+  "2027-01-20|Suave 40 + rectas": {
+    "date": "2027-01-20",
+    "workout_id": 1796180673,
+    "hash": "bdcf6d643b0c"
+  },
+  "2027-01-23|Activacion 25": {
+    "date": "2027-01-23",
+    "workout_id": 1796180674,
+    "hash": "16523cd32aec"
+  },
+  "2027-01-24|Carrera 10K sub50": {
+    "date": "2027-01-24",
+    "workout_id": 1796180677,
+    "hash": "a35157bb0e72"
   }
 }
