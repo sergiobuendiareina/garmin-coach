@@ -164,5 +164,569 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "name": "Suave 40",
+    "description": "Navidad: si no puedes, muévelo al domingo.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 40,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "name": "Larga 65",
+    "description": "Suave. Últimos 10 min a 5:40-5:50.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 55,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "interval",
+        "min": 10,
+        "pace": [
+          "5:50",
+          "5:40"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Series 6x1km",
+    "description": "1 km a 4:50-4:55, 2 min trotando suave.",
+    "steps": [
+      {
+        "type": "warmup",
+        "min": 15,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 6,
+        "steps": [
+          {
+            "type": "interval",
+            "km": 1,
+            "pace": [
+              "4:55",
+              "4:50"
+            ]
+          },
+          {
+            "type": "recovery",
+            "min": 2
+          }
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 10,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Suave 45 + rectas",
+    "description": "Rectas andando la recuperación.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 45,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 4,
+        "steps": [
+          {
+            "type": "interval",
+            "sec": 20,
+            "note": "Rápido pero suelto"
+          },
+          {
+            "type": "recovery",
+            "min": 1,
+            "note": "Andando"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "name": "Suave 40",
+    "description": "Año nuevo: suave, o descanso si la noche fue larga.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 40,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Larga 70",
+    "description": "Suave. Últimos 15 min a 5:30.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 55,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "interval",
+        "min": 15,
+        "pace": [
+          "5:35",
+          "5:25"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-04",
+    "name": "Series 5x1200",
+    "description": "1200 m a 4:50-4:55, 2:30 trotando.",
+    "steps": [
+      {
+        "type": "warmup",
+        "min": 15,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 5,
+        "steps": [
+          {
+            "type": "interval",
+            "km": 1.2,
+            "pace": [
+              "4:55",
+              "4:50"
+            ]
+          },
+          {
+            "type": "recovery",
+            "min": 2.5
+          }
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 10,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-06",
+    "name": "Suave 45 + rectas",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 45,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 4,
+        "steps": [
+          {
+            "type": "interval",
+            "sec": 20,
+            "note": "Rápido pero suelto"
+          },
+          {
+            "type": "recovery",
+            "min": 1,
+            "note": "Andando"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-08",
+    "name": "Tempo 3x10",
+    "description": "Bloques a 5:05-5:10, 2 min trote.",
+    "steps": [
+      {
+        "type": "warmup",
+        "min": 15,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 3,
+        "steps": [
+          {
+            "type": "interval",
+            "min": 10,
+            "pace": [
+              "5:10",
+              "5:05"
+            ]
+          },
+          {
+            "type": "recovery",
+            "min": 2
+          }
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 10,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-09",
+    "name": "Larga 75",
+    "description": "Suave. Últimos 15 min a 5:25.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 60,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "interval",
+        "min": 15,
+        "pace": [
+          "5:30",
+          "5:20"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-11",
+    "name": "Ritmo carrera 4x2km",
+    "description": "2 km a ritmo objetivo 4:55-5:00, 2:30 trotando.",
+    "steps": [
+      {
+        "type": "warmup",
+        "min": 15,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 4,
+        "steps": [
+          {
+            "type": "interval",
+            "km": 2,
+            "pace": [
+              "5:00",
+              "4:55"
+            ]
+          },
+          {
+            "type": "recovery",
+            "min": 2.5
+          }
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 10,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-13",
+    "name": "Suave 50 + rectas",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 50,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 4,
+        "steps": [
+          {
+            "type": "interval",
+            "sec": 20,
+            "note": "Rápido pero suelto"
+          },
+          {
+            "type": "recovery",
+            "min": 1,
+            "note": "Andando"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-15",
+    "name": "Tempo 25 continuo",
+    "description": "25 min seguidos a 5:05-5:10.",
+    "steps": [
+      {
+        "type": "warmup",
+        "min": 15,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "interval",
+        "min": 25,
+        "pace": [
+          "5:10",
+          "5:05"
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 10,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-16",
+    "name": "Larga 80",
+    "description": "Suave. Últimos 20 min a 5:20.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 60,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "interval",
+        "min": 20,
+        "pace": [
+          "5:25",
+          "5:15"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-18",
+    "name": "Ritmo carrera 3x2km",
+    "description": "Semana de carrera: menos volumen, misma intensidad.",
+    "steps": [
+      {
+        "type": "warmup",
+        "min": 15,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 3,
+        "steps": [
+          {
+            "type": "interval",
+            "km": 2,
+            "pace": [
+              "5:00",
+              "4:55"
+            ]
+          },
+          {
+            "type": "recovery",
+            "min": 2.5
+          }
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 10,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-20",
+    "name": "Suave 40 + rectas",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 40,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 4,
+        "steps": [
+          {
+            "type": "interval",
+            "sec": 20,
+            "note": "Rápido pero suelto"
+          },
+          {
+            "type": "recovery",
+            "min": 1,
+            "note": "Andando"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-23",
+    "name": "Activacion 25",
+    "description": "Víspera: suave y 3 x 1 min a ritmo de carrera.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 20,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 3,
+        "steps": [
+          {
+            "type": "interval",
+            "min": 1,
+            "pace": [
+              "5:00",
+              "4:55"
+            ]
+          },
+          {
+            "type": "recovery",
+            "min": 1
+          }
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 5,
+        "hr": [
+          135,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-24",
+    "name": "Carrera 10K sub50",
+    "description": "Objetivo 49:30. Km 1 a 5:00, no más rápido. Del 2 al 8 a 4:55-4:58. Los 2 últimos, lo que quede.",
+    "steps": [
+      {
+        "type": "warmup",
+        "min": 10,
+        "hr": [
+          135,
+          150
+        ],
+        "note": "Calentamiento + 3 rectas"
+      },
+      {
+        "type": "interval",
+        "km": 1,
+        "pace": [
+          "5:05",
+          "4:58"
+        ]
+      },
+      {
+        "type": "interval",
+        "km": 7,
+        "pace": [
+          "5:00",
+          "4:54"
+        ]
+      },
+      {
+        "type": "interval",
+        "km": 2,
+        "pace": [
+          "4:58",
+          "4:45"
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 5
+      }
+    ]
   }
 ]
