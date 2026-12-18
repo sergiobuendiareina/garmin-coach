@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:45+01:00",
+  "updated": "2026-12-18T23:40+01:00",
   "today": {
     "date": "2026-12-18",
     "sleep": {
@@ -23,17 +23,17 @@
       "at_wake": 66,
       "high": 66,
       "low": 14,
-      "latest": 59
+      "latest": 15
     },
     "stress": {
-      "avg": 20,
-      "max": 86,
-      "qualifier": "UNKNOWN"
+      "avg": 30,
+      "max": 88,
+      "qualifier": "BALANCED"
     },
     "resting_hr": 52,
     "resting_hr_7d": 51,
-    "steps": 2140,
-    "active_kcal": 59.0,
+    "steps": 10177,
+    "active_kcal": 204.0,
     "training_readiness": {
       "score": null,
       "level": null,
