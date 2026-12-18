@@ -4,25 +4,25 @@
     "workout_id": 1795230449,
     "hash": "b07df769b3d6"
   },
-  "2026-12-18|Tempo 3x8": {
-    "date": "2026-12-18",
-    "workout_id": 1795230450,
-    "hash": "2a53c29a6064"
-  },
-  "2026-12-19|Larga 60 min": {
+  "2026-12-19|Tempo 3x8": {
     "date": "2026-12-19",
-    "workout_id": 1795230452,
-    "hash": "441b34bb1be0"
+    "workout_id": 1796637663,
+    "hash": "149ce7f7178e"
   },
-  "2026-12-21|Series 5x3": {
+  "2026-12-20|Larga 60 min": {
+    "date": "2026-12-20",
+    "workout_id": 1796637664,
+    "hash": "6febee57c7cf"
+  },
+  "2026-12-21|Suave 40": {
     "date": "2026-12-21",
-    "workout_id": 1795230455,
-    "hash": "227a9bbd05b0"
+    "workout_id": 1796637666,
+    "hash": "ca11ea595076"
   },
-  "2026-12-23|Suave 45 + rectas": {
+  "2026-12-23|Series 5x3": {
     "date": "2026-12-23",
-    "workout_id": 1795230456,
-    "hash": "d3bdb67b9dea"
+    "workout_id": 1796637667,
+    "hash": "d91bc45842f7"
   },
   "2026-12-25|Suave 40": {
     "date": "2026-12-25",
