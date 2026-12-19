@@ -21,17 +21,17 @@
     "at_wake": 89,
     "high": 89,
     "low": 7,
-    "latest": 88
+    "latest": 37
   },
   "stress": {
-    "avg": 18,
-    "max": 78,
-    "qualifier": "UNKNOWN"
+    "avg": 28,
+    "max": 90,
+    "qualifier": "BALANCED"
   },
   "resting_hr": 52,
   "resting_hr_7d": 52,
-  "steps": 709,
-  "active_kcal": 13.0,
+  "steps": 4490,
+  "active_kcal": 123.0,
   "training_readiness": {
     "score": null,
     "level": null,
