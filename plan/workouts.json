@@ -73,24 +73,15 @@
   {
     "date": "2026-12-20",
     "name": "Larga 60 min",
-    "description": "Suave, pulsaciones por debajo de 150. Últimos 10 min a 5:45 solo si vas bien.",
+    "description": "Todo suave, pulsaciones por debajo de 150. Sin final rápido: ayer el Body Battery llegó a 7.",
     "steps": [
       {
         "type": "interval",
-        "min": 50,
+        "min": 60,
         "hr": [
           135,
           150
         ]
-      },
-      {
-        "type": "interval",
-        "min": 10,
-        "pace": [
-          "5:55",
-          "5:40"
-        ],
-        "note": "Opcional: solo si vas bien"
       }
     ]
   },
