@@ -87,23 +87,8 @@
   },
   {
     "date": "2026-12-21",
-    "name": "Suave 40",
-    "description": "Tercer día seguido: muy suave.",
-    "steps": [
-      {
-        "type": "interval",
-        "min": 40,
-        "hr": [
-          135,
-          150
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-23",
     "name": "Series 5x3",
-    "description": "Series del lunes, provisional: se ajusta con los datos del fin de semana.",
+    "description": "Llegas muy recuperado: series de vuelta al lunes.",
     "steps": [
       {
         "type": "warmup",
@@ -137,6 +122,37 @@
         "hr": [
           135,
           150
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "name": "Suave 45 + rectas",
+    "description": "Rodaje suave y 4 rectas de 20 s, andando 1 min entre ellas.",
+    "steps": [
+      {
+        "type": "interval",
+        "min": 45,
+        "hr": [
+          135,
+          150
+        ]
+      },
+      {
+        "type": "repeat",
+        "times": 4,
+        "steps": [
+          {
+            "type": "interval",
+            "sec": 20,
+            "note": "Rápido pero suelto"
+          },
+          {
+            "type": "recovery",
+            "min": 1,
+            "note": "Andando"
+          }
         ]
       }
     ]
