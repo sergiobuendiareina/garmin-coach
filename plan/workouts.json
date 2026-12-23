@@ -158,28 +158,21 @@
     ]
   },
   {
-    "date": "2026-12-25",
-    "name": "Suave 40",
-    "description": "Navidad: si no puedes, muévelo al domingo.",
-    "steps": [
-      {
-        "type": "interval",
-        "min": 40,
-        "hr": [
-          135,
-          150
-        ]
-      }
-    ]
-  },
-  {
     "date": "2026-12-26",
-    "name": "Larga 65",
-    "description": "Suave. Últimos 10 min a 5:40-5:50.",
+    "name": "Larga 65 suave",
+    "description": "Todo por pulsaciones, 135-150. Si a los 50 min vas fresco, últimos 10 min a 5:40-5:50; si no, sigue suave.",
     "steps": [
       {
+        "type": "warmup",
+        "min": 10,
+        "hr": [
+          125,
+          145
+        ]
+      },
+      {
         "type": "interval",
-        "min": 55,
+        "min": 45,
         "hr": [
           135,
           150
@@ -191,7 +184,8 @@
         "pace": [
           "5:50",
           "5:40"
-        ]
+        ],
+        "note": "Opcional: solo si vas fresco"
       }
     ]
   },
