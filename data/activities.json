@@ -214,5 +214,23 @@
     "vo2max": null,
     "elevation_gain_m": null,
     "avg_cadence": null
+  },
+  {
+    "id": 25481886922,
+    "start": "2026-12-23 11:04:17",
+    "type": "running",
+    "name": "Jerez de la Frontera Carrera",
+    "duration_min": 47.7,
+    "distance_km": 8.44,
+    "avg_pace_min_km": "5:38",
+    "avg_hr": 172.0,
+    "max_hr": 202.0,
+    "calories": 658.0,
+    "aerobic_te": 4.400000095367432,
+    "anaerobic_te": 2.299999952316284,
+    "training_load": null,
+    "vo2max": 51.0,
+    "elevation_gain_m": 16.0,
+    "avg_cadence": 153.71875
   }
 ]
