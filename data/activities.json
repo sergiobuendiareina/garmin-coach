@@ -1,23 +1,5 @@
 [
   {
-    "id": 25256949248,
-    "start": "2026-11-26 18:11:02",
-    "type": "hiit",
-    "name": "HIIT",
-    "duration_min": 63.6,
-    "distance_km": null,
-    "avg_pace_min_km": null,
-    "avg_hr": 134.0,
-    "max_hr": 181.0,
-    "calories": 502.0,
-    "aerobic_te": 2.4000000953674316,
-    "anaerobic_te": 2.299999952316284,
-    "training_load": null,
-    "vo2max": null,
-    "elevation_gain_m": null,
-    "avg_cadence": null
-  },
-  {
     "id": 25256949775,
     "start": "2026-11-27 22:16:03",
     "type": "indoor_cardio",

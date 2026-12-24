@@ -1146,11 +1146,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": null,
-          "decoDive": null
+          "subscribed": null
         },
         {
           "id": 1879334476,
@@ -1220,11 +1220,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": null,
-          "decoDive": null
+          "subscribed": null
         },
         {
           "id": 1881547666,
@@ -1294,11 +1294,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": null,
-          "decoDive": null
+          "subscribed": null
         },
         {
           "id": null,
@@ -1368,11 +1368,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": null,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": null,
-          "decoDive": null
+          "subscribed": null
         },
         {
           "id": null,
@@ -1442,11 +1442,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": null,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": null,
-          "decoDive": null
+          "subscribed": null
         },
         {
           "id": 25476729631,
@@ -1516,11 +1516,11 @@
           "hasSplits": false,
           "maxPackWeight": null,
           "phasedTrainingPlan": null,
+          "autoCalcCalories": false,
+          "decoDive": false,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": false,
-          "decoDive": false
+          "subscribed": null
         },
         {
           "id": 25481886922,
@@ -1590,11 +1590,11 @@
           "hasSplits": true,
           "maxPackWeight": null,
           "phasedTrainingPlan": null,
+          "autoCalcCalories": false,
+          "decoDive": false,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": false,
-          "decoDive": false
+          "subscribed": null
         }
       ]
     },
@@ -1671,11 +1671,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875254973,
@@ -1745,11 +1745,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875254974,
@@ -1819,11 +1819,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875254977,
@@ -1893,11 +1893,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         }
       ]
     },
@@ -1974,10 +1974,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "subscribed": null
         },
         {
@@ -2048,10 +2048,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "subscribed": null
         },
         {
@@ -2122,10 +2122,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "subscribed": null
         },
         {
@@ -2196,10 +2196,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "subscribed": null
         }
       ]
@@ -2580,11 +2580,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875255000,
@@ -2654,11 +2654,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875255003,
@@ -2728,11 +2728,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875255004,
@@ -2802,11 +2802,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         }
       ]
     },
