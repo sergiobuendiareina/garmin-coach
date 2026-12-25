@@ -1,23 +1,5 @@
 [
   {
-    "id": 25256949775,
-    "start": "2026-11-27 22:16:03",
-    "type": "indoor_cardio",
-    "name": "Cardio",
-    "duration_min": 38.2,
-    "distance_km": null,
-    "avg_pace_min_km": null,
-    "avg_hr": 153.0,
-    "max_hr": 186.0,
-    "calories": 414.0,
-    "aerobic_te": 3.0,
-    "anaerobic_te": 2.4000000953674316,
-    "training_load": null,
-    "vo2max": null,
-    "elevation_gain_m": null,
-    "avg_cadence": null
-  },
-  {
     "id": 25256951286,
     "start": "2026-11-28 09:43:54",
     "type": "running",
