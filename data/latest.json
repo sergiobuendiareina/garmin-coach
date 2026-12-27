@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T23:40+01:00",
+  "updated": "2026-12-27T14:17+01:00",
   "today": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "sleep": {
       "hours": null,
       "score": null,
@@ -26,14 +26,14 @@
       "latest": null
     },
     "stress": {
-      "avg": -1,
+      "avg": null,
       "max": null,
-      "qualifier": "UNKNOWN"
+      "qualifier": null
     },
     "resting_hr": null,
     "resting_hr_7d": null,
     "steps": null,
-    "active_kcal": 0.0,
+    "active_kcal": null,
     "training_readiness": {
       "score": null,
       "level": null,
