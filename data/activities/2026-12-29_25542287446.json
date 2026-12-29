@@ -1,0 +1,179 @@
+{
+  "summary": {
+    "id": 25542287446,
+    "start": "2026-12-29 11:15:39",
+    "type": "running",
+    "name": "Jerez de la Frontera Carrera",
+    "duration_min": 66.5,
+    "distance_km": 12.01,
+    "avg_pace_min_km": "5:32",
+    "avg_hr": 178.0,
+    "max_hr": 195.0,
+    "calories": 916.0,
+    "aerobic_te": 4.900000095367432,
+    "anaerobic_te": 0.0,
+    "training_load": null,
+    "vo2max": 52.0,
+    "elevation_gain_m": 16.0,
+    "avg_cadence": 155.34375
+  },
+  "laps": [
+    {
+      "n": 1,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.37,
+      "pace": "5:22",
+      "avg_hr": 134.0,
+      "max_hr": 147.0,
+      "cadence": 150.03125,
+      "elev_gain": 0.0
+    },
+    {
+      "n": 2,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.49,
+      "pace": "5:29",
+      "avg_hr": 147.0,
+      "max_hr": 149.0,
+      "cadence": 155.203125,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 3,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.48,
+      "pace": "5:28",
+      "avg_hr": 160.0,
+      "max_hr": 183.0,
+      "cadence": 154.953125,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 4,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.47,
+      "pace": "5:27",
+      "avg_hr": 182.0,
+      "max_hr": 185.0,
+      "cadence": 155.4375,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 5,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.61,
+      "pace": "5:36",
+      "avg_hr": 184.0,
+      "max_hr": 186.0,
+      "cadence": 155.53125,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 6,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.53,
+      "pace": "5:31",
+      "avg_hr": 186.0,
+      "max_hr": 189.0,
+      "cadence": 155.578125,
+      "elev_gain": 2.0
+    },
+    {
+      "n": 7,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.5,
+      "pace": "5:29",
+      "avg_hr": 190.0,
+      "max_hr": 193.0,
+      "cadence": 155.3125,
+      "elev_gain": 4.0
+    },
+    {
+      "n": 8,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.51,
+      "pace": "5:30",
+      "avg_hr": 191.0,
+      "max_hr": 193.0,
+      "cadence": 156.15625,
+      "elev_gain": 0.0
+    },
+    {
+      "n": 9,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.45,
+      "pace": "5:26",
+      "avg_hr": 192.0,
+      "max_hr": 194.0,
+      "cadence": 156.96875,
+      "elev_gain": 2.0
+    },
+    {
+      "n": 10,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.53,
+      "pace": "5:31",
+      "avg_hr": 191.0,
+      "max_hr": 193.0,
+      "cadence": 156.6875,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 11,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.91,
+      "pace": "5:54",
+      "avg_hr": 190.0,
+      "max_hr": 192.0,
+      "cadence": 156.03125,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 12,
+      "intensity": "ACTIVE",
+      "km": 1.0,
+      "min": 5.62,
+      "pace": "5:37",
+      "avg_hr": 191.0,
+      "max_hr": 195.0,
+      "cadence": 155.96875,
+      "elev_gain": 1.0
+    },
+    {
+      "n": 13,
+      "intensity": "ACTIVE",
+      "km": 0.01,
+      "min": 0.02,
+      "pace": "3:09",
+      "avg_hr": 193.0,
+      "max_hr": 193.0,
+      "cadence": 159.0,
+      "elev_gain": 0.0
+    }
+  ],
+  "hr_zones_min": {
+    "1": 0.6,
+    "2": 3.6,
+    "3": 9.7,
+    "4": 17.1,
+    "5": 35.1
+  },
+  "hr_zone_floors": {
+    "1": 104,
+    "2": 125,
+    "3": 146,
+    "4": 166,
+    "5": 187
+  }
+}
