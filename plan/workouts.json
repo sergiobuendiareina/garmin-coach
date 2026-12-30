@@ -289,39 +289,16 @@
     ]
   },
   {
-    "date": "2027-01-01",
-    "name": "Suave 40",
-    "description": "Año nuevo: suave, o descanso si la noche fue larga.",
-    "steps": [
-      {
-        "type": "interval",
-        "min": 40,
-        "hr": [
-          135,
-          150
-        ]
-      }
-    ]
-  },
-  {
     "date": "2027-01-02",
-    "name": "Larga 70",
-    "description": "Suave. Últimos 15 min a 5:30.",
+    "name": "Larga 60 suave",
+    "description": "Toda suave, que puedas hablar. Piernas cargadas: sin final rápido.",
     "steps": [
       {
         "type": "interval",
-        "min": 55,
+        "min": 60,
         "hr": [
           135,
           150
-        ]
-      },
-      {
-        "type": "interval",
-        "min": 15,
-        "pace": [
-          "5:35",
-          "5:25"
         ]
       }
     ]
