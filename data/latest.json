@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-30T07:32+01:00",
+  "updated": "2026-12-30T11:45+01:00",
   "today": {
     "date": "2026-12-30",
     "sleep": {
-      "hours": null,
-      "score": null,
-      "quality": null,
-      "deep_min": null,
-      "rem_min": null,
-      "awake_min": null,
-      "avg_overnight_hrv": null,
-      "body_battery_change": null
+      "hours": 8.67,
+      "score": 85,
+      "quality": "GOOD",
+      "deep_min": 81,
+      "rem_min": 112,
+      "awake_min": 24,
+      "avg_overnight_hrv": 58.0,
+      "body_battery_change": 73
     },
     "hrv": {
-      "status": null,
-      "last_night_avg": null,
+      "status": "NONE",
+      "last_night_avg": 58,
       "weekly_avg": null,
-      "baseline_low": null,
-      "baseline_high": null
+      "baseline_low": 56,
+      "baseline_high": 74
     },
     "body_battery": {
-      "at_wake": null,
-      "high": 30,
+      "at_wake": 87,
+      "high": 88,
       "low": 16,
-      "latest": 28
+      "latest": 88
     },
     "stress": {
-      "avg": 17,
-      "max": 28,
+      "avg": 14,
+      "max": 46,
       "qualifier": "UNKNOWN"
     },
-    "resting_hr": 56,
-    "resting_hr_7d": 59,
-    "steps": 30,
+    "resting_hr": 52,
+    "resting_hr_7d": 57,
+    "steps": 65,
     "active_kcal": 0.0,
     "training_readiness": {
       "score": null,

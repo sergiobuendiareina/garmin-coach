@@ -37,6 +37,53 @@
   },
   "workouts": [
     {
+      "workoutId": 1810007712,
+      "ownerId": 153781601,
+      "workoutName": "12-30 Test 30'",
+      "description": "Test de 30 min a tope y sostenido. Empieza a ~5:00/km y acelera si vas bien a partir del min 15.",
+      "updateDate": "2026-12-30T10:45:50.0",
+      "createdDate": "2026-12-30T10:45:50.0",
+      "sportType": {
+        "sportTypeId": 1,
+        "sportTypeKey": "running",
+        "displayOrder": 1
+      },
+      "trainingPlanId": null,
+      "author": {
+        "userProfilePk": null,
+        "displayName": null,
+        "fullName": null,
+        "profileImgNameLarge": null,
+        "profileImgNameMedium": null,
+        "profileImgNameSmall": null,
+        "userPro": false,
+        "vivokidUser": false
+      },
+      "estimatedDurationInSecs": 3460,
+      "estimatedDistanceInMeters": null,
+      "estimateType": null,
+      "estimatedDistanceUnit": {
+        "unitId": null,
+        "unitKey": null,
+        "factor": null
+      },
+      "poolLength": 0.0,
+      "poolLengthUnit": {
+        "unitId": null,
+        "unitKey": null,
+        "factor": null
+      },
+      "workoutProvider": null,
+      "workoutSourceId": null,
+      "consumer": null,
+      "atpPlanId": null,
+      "workoutNameI18nKey": null,
+      "descriptionI18nKey": null,
+      "workoutThumbnailUrl": "https://connect.garmin.com/chart-service/workout?data=md:s1,c2=600000.0,t6=v0.29411764705882354~0.31746031746031744;4(s3,c3=10000.0,t6=v0.4761904761904762~0.5;s4,c2=45000.0,t6=v0.2898550724637681~0.3125;);s4,c2=120000.0,t6=v0.2898550724637681~0.3125;s3,c2=1800000.0;s2,c2=600000.0,t6=v0.2777777777777778~0.30303030303030304;",
+      "shared": false,
+      "estimated": true
+    },
+    {
       "workoutId": 1802426994,
       "ownerId": 153781601,
       "workoutName": "12-26 Larga 65 suave",
@@ -883,53 +930,6 @@
       "estimated": true
     },
     {
-      "workoutId": 1796180642,
-      "ownerId": 153781601,
-      "workoutName": "12-30 Suave 45 + rectas",
-      "description": "Rectas andando la recuperación.",
-      "updateDate": "2026-12-17T14:23:26.0",
-      "createdDate": "2026-12-17T14:23:26.0",
-      "sportType": {
-        "sportTypeId": 1,
-        "sportTypeKey": "running",
-        "displayOrder": 1
-      },
-      "trainingPlanId": null,
-      "author": {
-        "userProfilePk": null,
-        "displayName": null,
-        "fullName": null,
-        "profileImgNameLarge": null,
-        "profileImgNameMedium": null,
-        "profileImgNameSmall": null,
-        "userPro": false,
-        "vivokidUser": false
-      },
-      "estimatedDurationInSecs": 3020,
-      "estimatedDistanceInMeters": null,
-      "estimateType": null,
-      "estimatedDistanceUnit": {
-        "unitId": null,
-        "unitKey": null,
-        "factor": null
-      },
-      "poolLength": 0.0,
-      "poolLengthUnit": {
-        "unitId": null,
-        "unitKey": null,
-        "factor": null
-      },
-      "workoutProvider": null,
-      "workoutSourceId": null,
-      "consumer": null,
-      "atpPlanId": null,
-      "workoutNameI18nKey": null,
-      "descriptionI18nKey": null,
-      "workoutThumbnailUrl": "https://connect.garmin.com/chart-service/workout?data=md:s3,c2=2700000.0,t4=v135.0~150.0;4(s3,c2=20000.0;s4,c2=60000.0;);",
-      "shared": false,
-      "estimated": true
-    },
-    {
       "workoutId": 1796180645,
       "ownerId": 153781601,
       "workoutName": "01-01 Suave 40",
@@ -1145,21 +1145,21 @@
           "beginPackWeight": null,
           "hasSplits": null,
           "maxPackWeight": null,
+          "phasedTrainingPlan": false,
           "autoCalcCalories": null,
           "decoDive": null,
-          "phasedTrainingPlan": false,
           "shareableEvent": false,
           "primaryEvent": null,
           "subscribed": null
         },
         {
-          "id": 1875254973,
+          "id": 1889082842,
           "groupId": null,
           "trainingPlanId": 0,
           "itemType": "workout",
           "activityTypeId": null,
           "wellnessActivityUuid": null,
-          "title": "12-30 Suave 45 + rectas",
+          "title": "12-30 Test 30'",
           "date": "2026-12-30",
           "duration": null,
           "distance": null,
@@ -1194,7 +1194,7 @@
           "lapCount": null,
           "bottomTime": null,
           "atpPlanId": null,
-          "workoutId": 1796180642,
+          "workoutId": 1810007712,
           "protectedWorkoutSchedule": false,
           "activeSets": null,
           "strokes": null,
@@ -1219,9 +1219,9 @@
           "beginPackWeight": null,
           "hasSplits": null,
           "maxPackWeight": null,
+          "phasedTrainingPlan": false,
           "autoCalcCalories": null,
           "decoDive": null,
-          "phasedTrainingPlan": false,
           "shareableEvent": false,
           "primaryEvent": null,
           "subscribed": null
@@ -1293,9 +1293,9 @@
           "beginPackWeight": null,
           "hasSplits": null,
           "maxPackWeight": null,
+          "phasedTrainingPlan": false,
           "autoCalcCalories": null,
           "decoDive": null,
-          "phasedTrainingPlan": false,
           "shareableEvent": false,
           "primaryEvent": null,
           "subscribed": null
@@ -1367,9 +1367,9 @@
           "beginPackWeight": null,
           "hasSplits": null,
           "maxPackWeight": null,
+          "phasedTrainingPlan": false,
           "autoCalcCalories": null,
           "decoDive": null,
-          "phasedTrainingPlan": false,
           "shareableEvent": false,
           "primaryEvent": null,
           "subscribed": null
@@ -1441,9 +1441,9 @@
           "beginPackWeight": null,
           "hasSplits": true,
           "maxPackWeight": null,
+          "phasedTrainingPlan": null,
           "autoCalcCalories": false,
           "decoDive": false,
-          "phasedTrainingPlan": null,
           "shareableEvent": false,
           "primaryEvent": null,
           "subscribed": null
@@ -1826,10 +1826,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "shareableEvent": false,
-          "primaryEvent": null,
           "autoCalcCalories": null,
           "decoDive": null,
+          "shareableEvent": false,
+          "primaryEvent": null,
           "subscribed": null
         },
         {
@@ -1900,10 +1900,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "shareableEvent": false,
-          "primaryEvent": null,
           "autoCalcCalories": null,
           "decoDive": null,
+          "shareableEvent": false,
+          "primaryEvent": null,
           "subscribed": null
         },
         {
@@ -1974,10 +1974,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "shareableEvent": false,
-          "primaryEvent": null,
           "autoCalcCalories": null,
           "decoDive": null,
+          "shareableEvent": false,
+          "primaryEvent": null,
           "subscribed": null
         },
         {
@@ -2048,10 +2048,10 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "shareableEvent": false,
-          "primaryEvent": null,
           "autoCalcCalories": null,
           "decoDive": null,
+          "shareableEvent": false,
+          "primaryEvent": null,
           "subscribed": null
         }
       ]
@@ -2129,11 +2129,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875255000,
@@ -2203,11 +2203,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875255003,
@@ -2277,11 +2277,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         },
         {
           "id": 1875255004,
@@ -2351,11 +2351,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
-          "autoCalcCalories": null,
-          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null
+          "subscribed": null,
+          "autoCalcCalories": null,
+          "decoDive": null
         }
       ]
     },
