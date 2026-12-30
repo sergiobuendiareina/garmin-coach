@@ -160,5 +160,23 @@
     "vo2max": 52.0,
     "elevation_gain_m": 16.0,
     "avg_cadence": 155.34375
+  },
+  {
+    "id": 25554195945,
+    "start": "2026-12-30 11:51:47",
+    "type": "running",
+    "name": "Jerez de la Frontera - 12-30 Test 30'",
+    "duration_min": 46.4,
+    "distance_km": 8.24,
+    "avg_pace_min_km": "5:37",
+    "avg_hr": 173.0,
+    "max_hr": 196.0,
+    "calories": 621.0,
+    "aerobic_te": 3.9000000953674316,
+    "anaerobic_te": 0.6000000238418579,
+    "training_load": null,
+    "vo2max": 52.0,
+    "elevation_gain_m": 10.0,
+    "avg_cadence": 153.9375
   }
 ]
