@@ -232,15 +232,15 @@
   },
   {
     "date": "2026-12-30",
-    "name": "Suave 45 + rectas",
-    "description": "Rectas andando la recuperación.",
+    "name": "Test 30'",
+    "description": "Test de 30 min a tope y sostenido. Empieza a ~5:00/km y acelera si vas bien a partir del min 15.",
     "steps": [
       {
-        "type": "interval",
-        "min": 45,
-        "hr": [
-          135,
-          150
+        "type": "warmup",
+        "min": 10,
+        "pace": [
+          "5:40",
+          "5:15"
         ]
       },
       {
@@ -249,14 +249,41 @@
         "steps": [
           {
             "type": "interval",
-            "sec": 20,
-            "note": "Rápido pero suelto"
+            "km": 0.1,
+            "pace": [
+              "3:30",
+              "3:20"
+            ]
           },
           {
             "type": "recovery",
-            "min": 1,
-            "note": "Andando"
+            "sec": 45,
+            "pace": [
+              "5:45",
+              "5:20"
+            ]
           }
+        ]
+      },
+      {
+        "type": "recovery",
+        "min": 2,
+        "pace": [
+          "5:45",
+          "5:20"
+        ]
+      },
+      {
+        "type": "interval",
+        "min": 30,
+        "note": "Test: el mejor ritmo que puedas sostener 30 min"
+      },
+      {
+        "type": "cooldown",
+        "min": 10,
+        "pace": [
+          "6:00",
+          "5:30"
         ]
       }
     ]
