@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-30T15:19+01:00",
+  "updated": "2026-12-31T01:24+01:00",
   "today": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "sleep": {
-      "hours": 8.67,
-      "score": 85,
-      "quality": "GOOD",
-      "deep_min": 81,
-      "rem_min": 112,
-      "awake_min": 24,
-      "avg_overnight_hrv": 58.0,
-      "body_battery_change": 73
+      "hours": null,
+      "score": null,
+      "quality": null,
+      "deep_min": null,
+      "rem_min": null,
+      "awake_min": null,
+      "avg_overnight_hrv": null,
+      "body_battery_change": null
     },
     "hrv": {
-      "status": "NONE",
-      "last_night_avg": 58,
+      "status": null,
+      "last_night_avg": null,
       "weekly_avg": null,
-      "baseline_low": 56,
-      "baseline_high": 74
+      "baseline_low": null,
+      "baseline_high": null
     },
     "body_battery": {
-      "at_wake": 87,
-      "high": 89,
-      "low": 16,
-      "latest": 69
+      "at_wake": null,
+      "high": null,
+      "low": null,
+      "latest": null
     },
     "stress": {
-      "avg": 19,
-      "max": 84,
-      "qualifier": "UNKNOWN"
+      "avg": null,
+      "max": null,
+      "qualifier": null
     },
-    "resting_hr": 52,
-    "resting_hr_7d": 57,
-    "steps": 1654,
-    "active_kcal": 33.0,
+    "resting_hr": null,
+    "resting_hr_7d": null,
+    "steps": null,
+    "active_kcal": null,
     "training_readiness": {
       "score": null,
       "level": null,
@@ -41,5 +41,5 @@
       "recovery_time_h": null
     }
   },
-  "vo2max_running": 52.2
+  "vo2max_running": null
 }

@@ -928,53 +928,6 @@
       "workoutThumbnailUrl": "https://connect.garmin.com/chart-service/workout?data=md:s1,c2=900000.0,t4=v135.0~150.0;6(s3,c3=100000.0,t6=v0.3389830508474576~0.3448275862068966;s4,c2=120000.0;);s2,c2=600000.0,t4=v135.0~150.0;",
       "shared": false,
       "estimated": true
-    },
-    {
-      "workoutId": 1795230449,
-      "ownerId": 153781601,
-      "workoutName": "12-16 Suave 40 + rectas",
-      "description": "Dormiste 5 h: rodaje tranquilo, pulsaciones por debajo de 150. Rectas solo si te encuentras bien.",
-      "updateDate": "2026-12-16T08:23:57.0",
-      "createdDate": "2026-12-16T08:23:57.0",
-      "sportType": {
-        "sportTypeId": 1,
-        "sportTypeKey": "running",
-        "displayOrder": 1
-      },
-      "trainingPlanId": null,
-      "author": {
-        "userProfilePk": null,
-        "displayName": null,
-        "fullName": null,
-        "profileImgNameLarge": null,
-        "profileImgNameMedium": null,
-        "profileImgNameSmall": null,
-        "userPro": false,
-        "vivokidUser": false
-      },
-      "estimatedDurationInSecs": 2720,
-      "estimatedDistanceInMeters": null,
-      "estimateType": null,
-      "estimatedDistanceUnit": {
-        "unitId": null,
-        "unitKey": null,
-        "factor": null
-      },
-      "poolLength": 0.0,
-      "poolLengthUnit": {
-        "unitId": null,
-        "unitKey": null,
-        "factor": null
-      },
-      "workoutProvider": null,
-      "workoutSourceId": null,
-      "consumer": null,
-      "atpPlanId": null,
-      "workoutNameI18nKey": null,
-      "descriptionI18nKey": null,
-      "workoutThumbnailUrl": "https://connect.garmin.com/chart-service/workout?data=md:s3,c2=2400000.0,t4=v135.0~150.0;4(s3,c2=20000.0;s4,c2=60000.0;);",
-      "shared": false,
-      "estimated": true
     }
   ],
   "events": [],
@@ -1052,11 +1005,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": null,
-          "decoDive": null
+          "subscribed": null
         },
         {
           "id": 1889082842,
@@ -1126,11 +1079,11 @@
           "hasSplits": null,
           "maxPackWeight": null,
           "phasedTrainingPlan": false,
+          "autoCalcCalories": null,
+          "decoDive": null,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": null,
-          "decoDive": null
+          "subscribed": null
         },
         {
           "id": 25542287446,
@@ -1200,11 +1153,11 @@
           "hasSplits": true,
           "maxPackWeight": null,
           "phasedTrainingPlan": null,
+          "autoCalcCalories": false,
+          "decoDive": false,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": false,
-          "decoDive": false
+          "subscribed": null
         },
         {
           "id": 25554195945,
@@ -1274,11 +1227,11 @@
           "hasSplits": true,
           "maxPackWeight": null,
           "phasedTrainingPlan": null,
+          "autoCalcCalories": false,
+          "decoDive": false,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
-          "autoCalcCalories": false,
-          "decoDive": false
+          "subscribed": null
         }
       ]
     },
@@ -1660,9 +1613,9 @@
           "phasedTrainingPlan": false,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
           "autoCalcCalories": null,
-          "decoDive": null
+          "decoDive": null,
+          "subscribed": null
         },
         {
           "id": 1875254987,
@@ -1734,9 +1687,9 @@
           "phasedTrainingPlan": false,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
           "autoCalcCalories": null,
-          "decoDive": null
+          "decoDive": null,
+          "subscribed": null
         },
         {
           "id": 1875254989,
@@ -1808,9 +1761,9 @@
           "phasedTrainingPlan": false,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
           "autoCalcCalories": null,
-          "decoDive": null
+          "decoDive": null,
+          "subscribed": null
         },
         {
           "id": 1875254993,
@@ -1882,9 +1835,9 @@
           "phasedTrainingPlan": false,
           "shareableEvent": false,
           "primaryEvent": null,
-          "subscribed": null,
           "autoCalcCalories": null,
-          "decoDive": null
+          "decoDive": null,
+          "subscribed": null
         }
       ]
     },
