@@ -1,23 +1,5 @@
 [
   {
-    "id": 25283491931,
-    "start": "2026-12-03 17:55:38",
-    "type": "hiit",
-    "name": "HIIT",
-    "duration_min": 74.7,
-    "distance_km": null,
-    "avg_pace_min_km": null,
-    "avg_hr": 123.0,
-    "max_hr": 177.0,
-    "calories": 515.0,
-    "aerobic_te": 2.200000047683716,
-    "anaerobic_te": 2.200000047683716,
-    "training_load": null,
-    "vo2max": null,
-    "elevation_gain_m": null,
-    "avg_cadence": null
-  },
-  {
     "id": 25370084625,
     "start": "2026-12-12 09:38:49",
     "type": "running",
