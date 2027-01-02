@@ -289,6 +289,31 @@
     ]
   },
   {
+    "date": "2027-01-02",
+    "name": "Suave 50",
+    "description": "Vuelta tras 3 días parado. Suave de verdad: que puedas hablar. Sin rectas ni final rápido.",
+    "steps": [
+      {
+        "type": "warmup",
+        "min": 10,
+        "note": "Muy suave"
+      },
+      {
+        "type": "interval",
+        "min": 35,
+        "pace": [
+          "6:50",
+          "6:15"
+        ]
+      },
+      {
+        "type": "cooldown",
+        "min": 5,
+        "note": "Muy suave"
+      }
+    ]
+  },
+  {
     "date": "2027-01-04",
     "name": "Suave 40 + rectas",
     "steps": [
