@@ -19,19 +19,19 @@
   },
   "body_battery": {
     "at_wake": null,
-    "high": null,
-    "low": null,
-    "latest": null
+    "high": 55,
+    "low": 55,
+    "latest": 55
   },
   "stress": {
-    "avg": null,
-    "max": null,
-    "qualifier": null
+    "avg": 56,
+    "max": 57,
+    "qualifier": "UNKNOWN"
   },
   "resting_hr": null,
   "resting_hr_7d": null,
-  "steps": null,
-  "active_kcal": null,
+  "steps": 923,
+  "active_kcal": 39.0,
   "training_readiness": {
     "score": null,
     "level": null,

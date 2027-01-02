@@ -160,5 +160,23 @@
     "vo2max": 52.0,
     "elevation_gain_m": 10.0,
     "avg_cadence": 153.9375
+  },
+  {
+    "id": 25586633831,
+    "start": "2027-01-02 12:32:48",
+    "type": "running",
+    "name": "Jerez de la Frontera - 01-02 Suave 50",
+    "duration_min": 50.1,
+    "distance_km": 7.72,
+    "avg_pace_min_km": "6:29",
+    "avg_hr": 161.0,
+    "max_hr": 181.0,
+    "calories": 605.0,
+    "aerobic_te": 3.200000047683716,
+    "anaerobic_te": 0.0,
+    "training_load": null,
+    "vo2max": 52.0,
+    "elevation_gain_m": 39.0,
+    "avg_cadence": 155.5
   }
 ]
